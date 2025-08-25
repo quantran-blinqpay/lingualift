@@ -3,6 +3,7 @@ import 'package:google_fonts/google_fonts.dart';
 import 'package:lingualift/common/app_colors.dart';
 import 'package:lingualift/common/app_images.dart';
 import 'package:lingualift/entity/todo_entity.dart';
+import 'package:lingualift/hello_screen.dart';
 import 'package:lingualift/new_word_page.dart';
 import 'package:lingualift/unit2_new_word_page.dart';
 import 'package:lingualift/widgets/exercises/exercise_a.dart';
@@ -124,6 +125,22 @@ class _TodoListPageState extends State<TodoListPage> {
                   child: Icon(Icons.check_box_outlined),
                 ),
                 Text("Vocabulary")
+              ],
+            ),
+          ),
+          const SizedBox(height: 10),
+          FloatingActionButton.extended(
+            heroTag: null,
+            onPressed: () {
+              Navigator.pushNamed(context, '/hello');
+            },
+            label: Row(
+              children: [
+                Padding(
+                  padding: const EdgeInsets.only(right: 4.0),
+                  child: Icon(Icons.waving_hand),
+                ),
+                Text("Hello")
               ],
             ),
           )

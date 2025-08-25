@@ -2,6 +2,7 @@ import 'package:cloud_firestore/cloud_firestore.dart';
 import 'package:firebase_core/firebase_core.dart';
 import 'package:flutter/material.dart';
 import 'package:lingualift/common/app_images.dart';
+import 'package:lingualift/hello_screen.dart';
 import 'package:lingualift/todo_list_page.dart';
 import 'package:lingualift/widgets/exercises/exercise_a.dart';
 import 'package:lingualift/single_answer_question.dart';
@@ -48,6 +49,9 @@ class MyApp extends StatelessWidget {
         colorScheme: ColorScheme.fromSeed(seedColor: Colors.deepPurple),
         useMaterial3: true,
       ),
+      routes: {
+        '/hello': (context) => const HelloScreen(),
+      },
       home: Container(
         decoration: BoxDecoration(
             image: DecorationImage(
